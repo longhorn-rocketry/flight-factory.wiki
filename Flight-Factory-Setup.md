@@ -17,7 +17,7 @@ These setup instructions assume a Linux distribution. We recommend Ubuntu 16.04 
 
 Download an Ubuntu 16.04 image [here](http://releases.ubuntu.com/16.04/) (note that 64-bit Intel processors also need the AMD64 image). Instructions for installing Ubuntu from a bootable USB can be found [here](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows#0).
 
-## Flight Factory Installation
+## Installation
 
 First, collect the dependencies.
 
