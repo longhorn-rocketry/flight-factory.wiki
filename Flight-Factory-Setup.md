@@ -1,4 +1,4 @@
-Flight Factory allows running flight computers through mock flights that generate realistic sensor data. This is particularly useful for testing state estimation, airbrake control, and general correctness of the code.
+Flight Factory allows running flight computers through mock flights that generate realistic sensor data. This is particularly useful for testing state estimation, airbrake control, and general code correctness.
 
 ---
 
