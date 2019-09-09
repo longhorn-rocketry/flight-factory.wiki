@@ -5,7 +5,7 @@ This wiki houses technical documentation for software used in the development an
 ## Getting Started
 
 * [Platform Overview](platform-overview)
-* Coding Style Guide
+* [Coding Style Guide](coding-style-guide)
 * Setting Up Flight Factory
 
 ## Important Documentation
