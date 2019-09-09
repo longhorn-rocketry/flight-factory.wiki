@@ -1,6 +1,6 @@
 We adhere to no published style guide, but have instead adopted our own that we believe maximizes clarity and aesthetic.
 
-## C/C++
+## C++
 
 * 80 character line limit, soft tabbing, two spaces per tab
 * `.h` header extension and `.cpp` source extension
