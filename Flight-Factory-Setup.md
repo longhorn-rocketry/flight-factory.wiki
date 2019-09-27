@@ -102,6 +102,14 @@ Configuration files follow the basic INI format, with a few exceptions. Valid se
   - `dry_mass` - Burnout mass
   - A list of `t F` pairs with monotonically increasing timesteps `t` mapped to
     thrust scalars `F`
+* `noise` - Noise distributions for environment and sensors
+  - Values for keys in this section may be one of the following distributions:
+    - `normal v m` - Normal distribution with variance `v` and mean `m`
+    - `uniform a b` - Uniform distribution with lower bound `a` and upper bound `b`
+  - `sensor_accel` - Accelerometer noise
+  - `sensor_pressure` - Pressure sensor noise
+  - `sensor_tempeprature` - Temperature sensor noise
+  - `physics_accel` - Vehicle acceleration noise
 
 Lines which begin with `#` are comments. An example config file is shown below.
 
@@ -144,6 +152,10 @@ dry_mass=5.048
 4.7 2100
 5.25 500
 6 0
+
+[noise]
+sensor_accel=normal 0.25 0
+physics_accel=normal 0.22 0.03
 ```
 
 For best results, we recommend using the `planar` drag model. Exactly how this works is some secret sauce; talk to the experimental team if you want the know-how.
